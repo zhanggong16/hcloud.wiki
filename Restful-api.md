@@ -8,6 +8,16 @@
 
 name:host自定义名称  
 description:host自定义描述  
+privateip:内网IP地址  
+os_type:操作系统类型  
+monitor_status:监控状态  
+cpu_physical:cpu物理核数  
+cpu_process:cpu核数  
+memory_total:内存总数  
+disk_usage:硬盘空间，多个挂载分开展示  
+state:host类型，不展示   
+project_id:所属项目id，不展示
+remark:备注，不展示  
 user_id:host所属用户id，不展示  
 host_key:host唯一键，不展示  
 * Response http code:200
