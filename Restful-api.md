@@ -29,6 +29,7 @@ host_key:host唯一键，不展示
 #### 报警规则添加
 描述：创建报警规则，可以为某一个实例创建报警规则
 请求方式：Post
+URL:/api/v1/alert_rules
 请求参数：
 {
   "host_id": "127.0.0.1",
@@ -36,7 +37,6 @@ host_key:host唯一键，不展示
   "service": "node",
   "monitor_items":  "memory_usage",
   "statistical_period": "5m",
-  "statistical_approach":  "max",
   "compute_mode":  ">",
   "threshold_value": 80,
   "contact_groups":["group1","group2"],
@@ -48,12 +48,78 @@ port                    Int	必选	exporter端口
 service	                String	必选	服务类型,node代表主机监控、mysql、nginx等
 monitor_items	        String	必选	监控项
 statistical_period	String	必选	统计周期
-statistical_approach	String  可选	统计方法
 compute_mode	        String	必选	计算方式，只能为以下几种<=,<,>,>=,==,!=
 contact_groups	        String	必选	报警规则通知的联系组，必须在控制台上已创建，为json array对应的string，例如 [“联系组1”,”联系组2”]
 notify_type	        Int	必选	通知类型，为0是邮件，为1是邮件+短信
+
+#### 删除报警规则
+描述：删除一个报警规则
+请求方式：Delete
+URL:/api/v1/alert_rules/{alertrules_id}
+
 #### 报警规则修改
+描述：修改报警规则
+请求方式：Put
+URL:/api/v1/alert_rules/{alertrules_id}
+请求参数：
+{
+ "action": {
+  "method": "modify",
+  "param":{
+     "statistical_period": "5m",
+     "compute_mode":  ">",
+     "threshold_value": 80,
+     "contact_groups":["group1","group2"],
+     "notify_type":1 
+      }
+   }
+}
+
+#### 禁用报警规则
+描述：禁用报警规则
+请求方式：Put
+URL:/api/v1/alert_rules/{alertrules_id}
+请求参数：
+{
+ "action": {
+  "method": "disable"
+   }
+}
+
+#### 启用报警规则
+描述：启用报警规则
+请求方式：Put
+URL:/api/v1/alert_rules/{alertrules_id}
+请求参数：
+{
+ "action": {
+  "method": "enable"
+   }
+}
+
 
 #### 报警规则展示
+描述：获取某个报警规则信息
+请求方式：Get
+URL:/api/v1/alert_rules/{alertrules_id}
+请求参数：
+Response：
+{
+  "updated": "2017-05-24T13:42:19+08:00",
+  "created": "2017-05-23T15:44:34+08:00",  
+  "host_id": "127.0.0.1",
+  "port": 9100,
+  "service": "node",
+  "monitor_items":  "memory_usage,
+  "statistical_period": "5m",
+  "compute_mode":  ">",
+  "threshold_value": 80,
+  "contact_groups":["group1","group2"],
+  "notify_type":1 ，
+  "status": "running"
+}
 
 #### 历史报警展示
+描述：获取报警历史信息
+请求方式：Get
+URL:/api/v1/alert/alert_history_list
