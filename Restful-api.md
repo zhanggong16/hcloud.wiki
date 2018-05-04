@@ -93,7 +93,10 @@ URL:/api/v1/alert_rules/{alertrules_id}
 请求参数：
 {
  "action": {
-  "method": "enable"
+  "method": "enable"，
+  "param":{
+     "silence_time": "2h",
+      }
    }
 }
 
