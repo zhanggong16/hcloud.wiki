@@ -95,7 +95,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
  "action": {
   "method": "enable"，
   "param":{
-     "silence_time": "2h",
+     "silence_time": "2", //单位h >=1
       }
    }
 }
