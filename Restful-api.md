@@ -69,7 +69,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
      "statistical_period": "5m",
      "compute_mode":  ">",
      "threshold_value": 80,
-     "contact_groups":["group1","group2"],
+     "contact_groups": "group1,group2",
      "notify_type":1 
       }
    }
