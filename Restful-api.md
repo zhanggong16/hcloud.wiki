@@ -82,7 +82,10 @@ URL:/api/v1/alert_rules/{alertrules_id}
 请求参数：
 {
  "action": {
-  "method": "disable"
+  "method": "disable",
+  "param":{
+     "silence_time": "2" //单位h >=1
+      }
    }
 }
 
@@ -93,10 +96,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
 请求参数：
 {
  "action": {
-  "method": "enable"，
-  "param":{
-     "silence_time": "2", //单位h >=1
-      }
+  "method": "enable"
    }
 }
 
