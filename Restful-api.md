@@ -101,7 +101,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
 }
 
 
-#### 报警规则展示
+#### 单个报警规则展示
 描述：获取某个报警规则信息
 请求方式：Get
 URL:/api/v1/alert_rules/{alertrules_id}
@@ -122,7 +122,16 @@ Response：
   "status": "running"
 }
 
+#### 报警规则列表展示
+描述：获取报警规则列表信息
+请求方式：Get
+URL:/api/v1/alert_rules_list
+请求参数：
+Response：
+{u'status': u'success', u'message': u'undefine', u'data': [{u'status': u'0', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-04-09 14:38:44', u'service': u'node', u'alert_rules_id': u'a68df93c-3bc0-11e8-a9e5-fa163ea5419d', u'contact_groups': u'', u'compute_mode': u'>', u'port': u'3306', u'statistical_approach': u'max', u'create_time': u'2018-04-09 14:38:44', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 16:02:19', u'service': u'node', u'alert_rules_id': u'4d20fc14-4ea8-11e8-9f52-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 16:02:19', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 16:04:29', u'service': u'node', u'alert_rules_id': u'9a1b4d1c-4ea8-11e8-9d4a-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 16:04:28', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 16:08:51', u'service': u'node', u'alert_rules_id': u'2dbffcde-4ea9-11e8-80be-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 16:08:35', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 16:26:15', u'service': u'node', u'alert_rules_id': u'9af6382a-4eab-11e8-9b3a-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 16:25:58', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 18:20:42', u'service': u'node', u'alert_rules_id': u'a1d19936-4ebb-11e8-ae5f-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 18:20:41', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 18:22:53', u'service': u'node', u'alert_rules_id': u'efb0a3ea-4ebb-11e8-9773-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 18:22:52', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'2', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-03 18:27:53', u'service': u'node', u'alert_rules_id': u'a2a1b8e0-4ebc-11e8-94d5-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-03 18:27:52', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'1', u'statistical_period': u'5s', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-04 09:53:48', u'service': u'node', u'alert_rules_id': u'f1a8a986-4f3d-11e8-81e4-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-04 09:53:30', u'silence_time': u'0', u'host_id': u'114.67.76.75', u'notify_type': u'0', u'threshold_value': u'1'}, {u'status': u'1', u'statistical_period': u'5m', u'monitor_items': u'memory_usage', u'update_time': u'2018-05-04 18:00:33', u'service': u'node', u'alert_rules_id': u'dea9afb4-4f43-11e8-8430-fa163ea5419d', u'contact_groups': u'machao', u'compute_mode': u'>', u'port': u'9100', u'statistical_approach': u'max', u'create_time': u'2018-05-04 10:35:55', u'silence_time': u'0', u'host_id': u'192.168.0.92', u'notify_type': u'1', u'threshold_value': u'1'}]}
 #### 历史报警展示
 描述：获取报警历史信息
 请求方式：Get
-URL:/api/v1/alert/alert_history_list
+URL:/api/v1/alert/alert
+Response：
+{u'status': u'success', u'message': u'undefine', u'data': [{u'status': u'0', u'monitor_items': u'memory_usage', u'service': u'node', u'alert_rules_id': u'a68df93c-3bc0-11e8-a9e5-fa163ea5419d', u'contact_groups': u'', u'port': u'9100', u'state': u'firing', u'alert_time': u'2018-05-02 17:28:08', u'current_value': u'4.534909', u'host_id': u'192.168.0.32', u'last_time': u'0'}]}
