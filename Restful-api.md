@@ -135,3 +135,46 @@ Response：
 URL:/api/v1/alert/alert
 Response：
 {u'status': u'success', u'message': u'undefine', u'data': [{u'status': u'0', u'monitor_items': u'memory_usage', u'service': u'node', u'alert_rules_id': u'a68df93c-3bc0-11e8-a9e5-fa163ea5419d', u'contact_groups': u'', u'port': u'9100', u'state': u'firing', u'alert_time': u'2018-05-02 17:28:08', u'current_value': u'4.534909', u'host_id': u'192.168.0.32', u'last_time': u'0'}]}
+
+相关表结构：
+1.报警规则
+CREATE TABLE `alert_rules` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `alert_rules_id` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '报警规则ID，自动生成',
+  `host_id` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '主机地址',
+  `port` smallint(5) NOT NULL DEFAULT '3306' COMMENT '实例端口',
+  `service` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '监控服务类型，host，mysql等',
+  `monitor_items` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '监控项',
+  `statistical_period` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '统计周期',
+  `statistical_approach` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '统计方法',
+  `compute_mode` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '计算方式',
+  `threshold_value` int(4) NOT NULL DEFAULT '0' COMMENT '阈值',
+  `silence_time` int(4) NOT NULL DEFAULT '0' COMMENT '沉默周期',
+  `contact_groups` varchar(256) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '联系组',
+  `notify_type` tinyint(1) NOT NULL DEFAULT '0' COMMENT '0 邮件, 1 邮件和短信',
+  `status` tinyint(1) NOT NULL DEFAULT '0' COMMENT '0 running, 1 completed, 2 error',
+  `deleted` tinyint(1) DEFAULT '0' COMMENT '0未被删除, 1被删除',
+  `deleted_time` datetime DEFAULT NULL,
+  `create_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  `update_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '修改时间',
+  PRIMARY KEY (`id`),
+  KEY `idx_host_id_service` (`host_id`,`service`)
+) ENGINE=InnoDB AUTO_INCREMENT=101 DEFAULT CHARSET=utf8 COLLATE=utf8_bin
+
+2.报警历史
+ CREATE TABLE `alert_history` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `alert_rules_id` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '报警规则ID，自动生成',
+  `monitor_items` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '监控项',
+  `host_id` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '主机唯一ID，自动生成',
+  `port` smallint(5) NOT NULL DEFAULT '3306' COMMENT '实例端口',
+  `service` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '监控服务类型，host，mysql等',
+  `alert_time` datetime DEFAULT NULL COMMENT '发生报警的时间',
+  `current_value` decimal(15,6) NOT NULL DEFAULT '0.000000' COMMENT '报警当前值',
+  `last_time` int(4) NOT NULL DEFAULT '0' COMMENT '报警持续时间',
+  `state` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '报警规则状态',
+  `contact_groups` varchar(256) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '联系组',
+  `status` tinyint(1) NOT NULL DEFAULT '0' COMMENT '通知发送状态，0为已通知用户，1为不在生效期未通知，2为处于报警沉默期未通知',
+  PRIMARY KEY (`id`),
+  KEY `idx_host_id_service` (`host_id`,`service`)
+) ENGINE=InnoDB AUTO_INCREMENT=10369 DEFAULT CHARSET=utf8 COLLATE=utf8_bin
