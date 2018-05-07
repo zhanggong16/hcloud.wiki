@@ -138,6 +138,7 @@ Response：
 
 相关表结构：
 1.报警规则
+
 CREATE TABLE `alert_rules` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
   `alert_rules_id` varchar(50) COLLATE utf8_bin NOT NULL DEFAULT '' COMMENT '报警规则ID，自动生成',
