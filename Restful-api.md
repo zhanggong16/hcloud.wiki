@@ -32,6 +32,7 @@ host_key:host唯一键，不展示
 URL:/api/v1/alert_rules
 请求参数：
 {
+ [{ 
   "host_id": "127.0.0.1",
   "port": 9100,
   "service": "node",
@@ -39,8 +40,20 @@ URL:/api/v1/alert_rules
   "statistical_period": "5m",
   "compute_mode":  ">",
   "threshold_value": 80,
-  "contact_groups":["group1","group2"],
+  "contact_groups": "group1,group2",
   "notify_type":1 
+ },
+{
+ "host_id": "127.0.0.1",
+  "port": 9100,
+  "service": "node",
+  "monitor_items":  "cpu_usage",
+  "statistical_period": "5m",
+  "compute_mode":  ">",
+  "threshold_value": 80,
+  "contact_groups": "group1,group2",
+  "notify_type":1 
+}]
 }
 名称	                类型	是否必须	描述
 host_id                 String	是	exporter实例
