@@ -23,13 +23,20 @@ host_key:host唯一键，不展示
 * Response http code:200
 * Validation:NULL
 
+### 监控展示
+#### 监控图表，表头返回接口
+* Url:/api/v1/
+* Method:GET
+* Httpbody:NULL
+* Response:
 
 
 ### 报警管理
 #### 报警规则添加
 描述：创建报警规则，可以为某一个实例创建报警规则
 请求方式：Post
-URL:/api/v1/alert_rules
+URL:/api/v1/monitor/data/<string:category>/<string:host_key>
+http://localhost:5000/api/v1/monitor/data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d
 请求参数：
 {
   "host_id": "127.0.0.1", // 实例
