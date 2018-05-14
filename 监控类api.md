@@ -73,10 +73,13 @@
 }
 
 aggregation，聚合方式
-category，监控所属服务
-interval，用户配置的抽取监控间隔
-name，监控的后台名称
-nick_name，前台展示的名称
 
+category，监控所属服务
+
+interval，用户配置的抽取监控间隔
+
+name，监控的后台名称
+
+nick_name，前台展示的名称
 * Response http code:200
 * Validation:NULL
