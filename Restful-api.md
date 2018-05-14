@@ -37,7 +37,8 @@ host_key，实例的host_key
 #### 报警规则添加
 描述：创建报警规则，可以为某一个实例创建报警规则
 请求方式：Post
-URL:/api/v1/monitor/data/<string:category>/<string:host_key>
+URL:/api/v1/monitor/data/\<string:category\>/\<string:host_key\>
+
 http://localhost:5000/api/v1/monitor/data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d
 请求参数：
 {
