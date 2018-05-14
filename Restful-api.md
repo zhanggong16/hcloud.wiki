@@ -96,6 +96,14 @@ host_key:host唯一键，不展示
     "status": "success"
 }
 
+aggregation，聚合方式
+category，监控所属服务
+interval，用户配置的抽取监控间隔
+name，监控的后台名称
+nick_name，前台展示的名称
+
+* Response http code:200
+* Validation:NULL
 ### 报警管理
 #### 报警规则添加
 描述：创建报警规则，可以为某一个实例创建报警规则
