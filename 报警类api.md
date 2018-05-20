@@ -67,7 +67,6 @@ URL:/api/v1/alert_rules
       //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
-   
     },
     {
       "silence": false
