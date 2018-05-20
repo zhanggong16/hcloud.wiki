@@ -12,13 +12,13 @@ URL:/api/v1/alert_rules
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
-      "statistical_period": "5m",
+      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
     {
       "monitor_items": "memory_usage",
-      "statistical_period": "5m",
+      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     }
@@ -37,7 +37,7 @@ id                      String	是	exporter实例
 port                    Int	必选	exporter端口
 service	                String	必选	服务类型,node代表主机监控、mysql、nginx等
 monitor_items	        String	必选	监控项
-statistical_period	String	必选	统计周期
+//statistical_period	String	必选	统计周期
 compute_mode	        String	必选	计算方式，只能为以下几种<=,<,>,>=,==,!=
 contact_groups	        String	必选	报警规则通知的联系组，必须在控制台上已创建，为json array对应的string，例如 [“联系组1”,”联系组2”]
 notify_type	        Int	必选	通知类型，0是邮件，1是短信 2是邮件加短信
@@ -59,7 +59,7 @@ URL:/api/v1/alert_rules
     {
       "silence": true
       "monitor_items": "memory_usage",
-      "statistical_period": "5m",
+      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
    
@@ -67,7 +67,7 @@ URL:/api/v1/alert_rules
     {
       "silence": false
       "monitor_items": "memory_usage",
-      "statistical_period": "5m",
+      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
