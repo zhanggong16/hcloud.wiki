@@ -57,7 +57,10 @@ URL:/api/v1/alert_rules
   "service": "node",	// 服务类型
   "rules": [	// 规则列表
     {
-      "silence": true
+      "silence": [
+       0,//修改
+       1,//禁用
+       2//启用]
       "monitor_items": "memory_usage",
       //"statistical_period": "5m",
       "compute_mode": ">",
