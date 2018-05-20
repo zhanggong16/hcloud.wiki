@@ -7,7 +7,7 @@ URL:/api/v1/alert_rules
 
 请求参数：
 {
-  "host_id": "127.0.0.1", // 实例
+  "id": "127.0.0.1", // 实例
   "service": "node",	// 服务类型
   "rules": [	// 规则列表
     {
@@ -33,7 +33,7 @@ URL:/api/v1/alert_rules
   ]
 }
 名称	                类型	是否必须	描述
-host_id                 String	是	exporter实例
+id                      String	是	exporter实例
 port                    Int	必选	exporter端口
 service	                String	必选	服务类型,node代表主机监控、mysql、nginx等
 monitor_items	        String	必选	监控项
@@ -53,7 +53,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
 URL:/api/v1/alert_rules
 请求参数：
 {
-  "host_id": "127.0.0.1", // 实例
+  "id": "127.0.0.1", // 实例
   "service": "node",	// 服务类型
   "rules": [	// 规则列表
     {
