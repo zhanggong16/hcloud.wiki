@@ -66,7 +66,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
    }
 }
 
-#### 禁用报警规则
+#### 禁用报警规则(废除)
 描述：禁用报警规则
 请求方式：Put
 URL:/api/v1/alert_rules/{alertrules_id}
@@ -80,7 +80,7 @@ URL:/api/v1/alert_rules/{alertrules_id}
    }
 }
 
-#### 启用报警规则
+#### 启用报警规则（废除）
 描述：启用报警规则
 请求方式：Put
 URL:/api/v1/alert_rules/{alertrules_id}
