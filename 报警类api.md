@@ -3,9 +3,8 @@
 #### 报警规则添加
 描述：创建报警规则，可以为某一个实例创建报警规则
 请求方式：Post
-URL:/api/v1/monitor/data/\<string:category\>/\<string:host_key\>
+URL:/api/v1/alert_rules
 
-http://localhost:5000/api/v1/monitor/data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d
 请求参数：
 {
   "host_id": "127.0.0.1", // 实例
@@ -51,19 +50,36 @@ URL:/api/v1/alert_rules/{alertrules_id}
 #### 报警规则修改
 描述：修改报警规则
 请求方式：Put
-URL:/api/v1/alert_rules/{alertrules_id}
+URL:/api/v1/alert_rules
 请求参数：
 {
- "action": {
-  "method": "modify",
-  "param":{
-     "statistical_period": "5m",
-     "compute_mode":  ">",
-     "threshold_value": 80,
-     "contact_groups": "group1,group2",
-     "notify_type":1 
-      }
-   }
+  "host_id": "127.0.0.1", // 实例
+  "service": "node",	// 服务类型
+  "rules": [	// 规则列表
+    {
+      "silence": true
+      "monitor_items": "memory_usage",
+      "statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+   
+    },
+    {
+      "silence": false
+      "monitor_items": "memory_usage",
+      "statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+    },
+      "contact_groups": [  //告警接收人列表
+      "group1",
+      "group2"
+    ],
+    "notify_type": [	//告警方式 0-email 1-短信
+      0,
+      1
+    ]
+  ]
 }
 
 #### 禁用报警规则(废除)
