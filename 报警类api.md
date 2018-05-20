@@ -152,14 +152,6 @@ Response：
       "compute_mode": ">",
       "threshold_value": 80
     }
-  ],
-  "contact_groups": [  //告警接收人列表
-    "group1",
-    "group2"
-  ],
-  "notify_type": [	//告警方式 0-email 1-短信
-    0,
-    1
   ]
 }
 
@@ -186,16 +178,9 @@ Response：
       "compute_mode": ">",
       "threshold_value": 80
     }
-  ],
-  "contact_groups": [  //告警接收人列表
-    "group1",
-    "group2"
-  ],
-  "notify_type": [	//告警方式 0-email 1-短信
-    0,
-    1
   ]
 ],
+
 [
   "service": "mysql",	// 服务类型
   "name": "temp2"
@@ -212,14 +197,6 @@ Response：
       "compute_mode": ">",
       "threshold_value": 80
     }
-  ],
-  "contact_groups": [  //告警接收人列表
-    "group1",
-    "group2"
-  ],
-  "notify_type": [	//告警方式 0-email 1-短信
-    0,
-    1
   ]
 ]
 
