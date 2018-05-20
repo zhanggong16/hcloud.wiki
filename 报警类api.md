@@ -9,6 +9,7 @@ URL:/api/v1/alert_rules
 {
   "id": "127.0.0.1", // 实例
   "service": "node",	// 服务类型
+  "name": "temp1", //模板名称
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
@@ -55,6 +56,7 @@ URL:/api/v1/alert_rules
 {
   "id": "127.0.0.1", // 实例
   "service": "node",	// 服务类型
+  "name": "temp1"
   "rules": [	// 规则列表
     {
       "silence": [
@@ -140,6 +142,7 @@ URL:/api/v1/alert_rules_list/service/{node}
 Response：
 {
   "service": "node",	// 服务类型
+  "name": "temp1"
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
@@ -173,6 +176,7 @@ Response：
 {
   "services":[
   "service": "node",	// 服务类型
+  "name": "temp1"
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
@@ -198,6 +202,7 @@ Response：
 ],
 [
   "service": "mysql",	// 服务类型
+  "name": "temp2"
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
