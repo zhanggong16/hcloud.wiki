@@ -43,7 +43,7 @@ compute_mode	        String	必选	计算方式，只能为以下几种<=,<,>,>=
 contact_groups	        String	必选	报警规则通知的联系组，必须在控制台上已创建，为json array对应的string，例如 [“联系组1”,”联系组2”]
 notify_type	        Int	必选	通知类型，0是邮件，1是短信 2是邮件加短信
 
-#### 删除报警规则
+#### 删除报警规则（废除）
 描述：删除一个报警规则
 请求方式：Delete
 URL:/api/v1/alert_rules/{alertrules_id}
