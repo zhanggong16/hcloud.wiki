@@ -132,8 +132,8 @@ Response：
   "status": "running"
 }
 
-#### 报警规则列表展示
-描述：获取报警规则列表信息
+#### 某个服务的报警规则列表展示
+描述：获取某个服务的报警规则列表信息
 请求方式：Get
 URL:/api/v1/alert_rules_list/service/{node}
 请求参数：
@@ -162,6 +162,66 @@ Response：
     0,
     1
   ]
+}
+
+#### 所有服务的报警规则列表展示
+描述：获取所有服务的报警规则列表信息
+请求方式：Get
+URL:/api/v1/alert_rules_list
+请求参数：
+Response：
+{
+  "services":[
+  "service": "node",	// 服务类型
+  "rules": [	// 规则列表
+    {
+      "monitor_items": "memory_usage",
+      //"statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+    },
+    {
+      "monitor_items": "memory_usage",
+      //"statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+    }
+  ],
+  "contact_groups": [  //告警接收人列表
+    "group1",
+    "group2"
+  ],
+  "notify_type": [	//告警方式 0-email 1-短信
+    0,
+    1
+  ]
+],
+[
+  "service": "mysql",	// 服务类型
+  "rules": [	// 规则列表
+    {
+      "monitor_items": "memory_usage",
+      //"statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+    },
+    {
+      "monitor_items": "memory_usage",
+      //"statistical_period": "5m",
+      "compute_mode": ">",
+      "threshold_value": 80
+    }
+  ],
+  "contact_groups": [  //告警接收人列表
+    "group1",
+    "group2"
+  ],
+  "notify_type": [	//告警方式 0-email 1-短信
+    0,
+    1
+  ]
+]
+
 }
 #### 历史报警展示
 描述：获取报警历史信息
