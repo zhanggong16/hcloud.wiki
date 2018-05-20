@@ -59,17 +59,14 @@ URL:/api/v1/alert_rules
   "name": "temp1"
   "rules": [	// 规则列表
     {
-      "silence": [
-       0,//修改
-       1,//禁用
-       2//启用]
+      "silence": 0 //0 修改1 禁用2 启用
       "monitor_items": "memory_usage",
       //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
     {
-      "silence": false
+      "silence": 0
       "monitor_items": "memory_usage",
       //"statistical_period": "5m",
       "compute_mode": ">",
