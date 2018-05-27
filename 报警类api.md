@@ -28,8 +28,8 @@ URL:/api/v1/alert_rules
     "group2"
   ],
   "notify_type": [
-    0,
-    1
+    '0',
+    '1'
   ]
 }
 ```
@@ -75,8 +75,8 @@ URL:/api/v1/alert_rules
     "group2"
   ],
   "notify_type": [
-    0,
-    1
+    '0',
+    '1'
   ]
 }
 ```
