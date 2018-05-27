@@ -145,19 +145,38 @@ Response：
 ```json
 {
   "service": "node",
-  "name": "temp1",
-  "rules": [
+  "names":[
     {
-      "monitor_items": "memory_usage",
-      "compute_mode": ">",
-      "threshold_value": 80
-    },
-    {
-      "monitor_items": "memory_usage",
-      "compute_mode": ">",
-      "threshold_value": 80
-    }
-  ]
+      "name": "temp1",
+      "rules": [
+      {
+        "monitor_items": "memory_usage",
+        "compute_mode": ">",
+        "threshold_value": 80
+      },
+      {
+        "monitor_items": "memory_usage",
+        "compute_mode": ">",
+        "threshold_value": 80
+      }
+    ]
+   },
+   {
+      "name": "temp2",
+      "rules": [
+      {
+        "monitor_items": "memory_usage",
+        "compute_mode": ">",
+        "threshold_value": 80
+      },
+      {
+        "monitor_items": "memory_usage",
+        "compute_mode": ">",
+        "threshold_value": 80
+      }
+    ]
+   }
+]
 }
 ```
 #### 所有服务的报警规则列表展示
