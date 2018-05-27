@@ -167,24 +167,26 @@ URL:/api/v1/alert_rules_list
 请求参数：
 Response：
 ```json
-{[
-  "service": "node",
-  "name": "temp1",
-  "rules": [
+{
+  "services": [
     {
-      "monitor_items": "memory_usage",
-      "compute_mode": ">",
-      "threshold_value": 80
-    },
-    {
-      "monitor_items": "memory_usage",
-      "compute_mode": ">",
-      "threshold_value": 80
-    }
-  ]
-],
-[
-  "service": "mysql",
+      "service": "node",
+      "name": "temp1",
+      "rules": [
+        {
+          "monitor_items": "memory_usage",
+          "compute_mode": ">",
+          "threshold_value": 80
+        },
+        {
+          "monitor_items": "memory_usage",
+          "compute_mode": ">",
+          "threshold_value": 80
+        }
+      ] 
+     }
+   ],
+[{"service": "mysql",
   "name": "temp2",
   "rules": [
     {
@@ -198,6 +200,7 @@ Response：
       "threshold_value": 80
     }
   ]
+}
 ]
 }
 ```
