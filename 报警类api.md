@@ -6,7 +6,7 @@
 URL:/api/v1/alert_rules
 
 请求参数：
-{
+`{
   "id": "127.0.0.1", // 实例
   "service": "node",	// 服务类型
   "name": "temp1", //模板名称
@@ -32,7 +32,7 @@ URL:/api/v1/alert_rules
     0,
     1
   ]
-}
+}`
 名称	                类型	是否必须	描述
 id                      String	是	exporter实例
 port                    Int	必选	exporter端口
