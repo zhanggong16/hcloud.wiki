@@ -167,8 +167,7 @@ URL:/api/v1/alert_rules_list
 请求参数：
 Response：
 ```json
-{
-  "services":[
+{[
   "service": "node",
   "name": "temp1",
   "rules": [
