@@ -170,7 +170,6 @@ Response：
   "services": [
     {
       "service": "node",
-      "name": "temp1",
       "rules": [
         {
           "monitor_items": "memory_usage",
@@ -186,7 +185,6 @@ Response：
      },
    {
       "service": "mysql",
-      "name": "temp2",
       "rules": [
         {
           "monitor_items": "memory_usage",
