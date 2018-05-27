@@ -13,7 +13,7 @@ URL:/api/v1/alert_rules
   "name": "temp1",
   "rules": [
     {
-      "monitor_items": "memory_usage",
+      "monitor_items": "cpu_usage",
       "compute_mode": ">",
       "threshold_value": 80
     },
