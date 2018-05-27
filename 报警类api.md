@@ -55,7 +55,7 @@ URL:/api/v1/alert_rules
 {
   "id": "127.0.0.1",
   "service": "node",
-  "name": "temp1"
+  "name": "temp1",
   "rules": [
     {
       "silence": 0,
