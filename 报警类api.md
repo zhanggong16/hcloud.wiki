@@ -139,7 +139,7 @@ Response：
 #### 某个服务的报警规则列表展示
 描述：获取某个服务的报警规则列表信息
 请求方式：Get
-URL:/api/v1/alert_rules_list/service/{service_name}
+URL:/api/v1/alert_rules/service/{service_name}
 请求参数：
 Response：
 ```json
