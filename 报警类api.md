@@ -142,31 +142,31 @@ Response：
 URL:/api/v1/alert_rules_list/service/{service_name}
 请求参数：
 Response：
+```json
 {
-  "service": "node",	// 服务类型
+  "service": "node",
   "name": "temp1"
-  "rules": [	// 规则列表
+  "rules": [
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     }
   ]
 }
-
+```
 #### 所有服务的报警规则列表展示
 描述：获取所有服务的报警规则列表信息
 请求方式：Get
 URL:/api/v1/alert_rules_list
 请求参数：
 Response：
+```json
 {
   "services":[
   "service": "node",	// 服务类型
@@ -174,7 +174,6 @@ Response：
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
@@ -192,20 +191,18 @@ Response：
   "rules": [	// 规则列表
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     },
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     }
   ]
 ]
-
 }
+```
 #### 历史报警展示
 描述：获取报警历史信息
 请求方式：Get
