@@ -8,7 +8,7 @@ URL:/api/v1/alert_rules
 请求参数：
 ```json
 {
-  "id": "127.0.0.1", // 实例
+  "id": "127.0.0.1", # 实例
   "service": "node",	// 服务类型
   "name": "temp1", //模板名称
   "rules": [	// 规则列表
