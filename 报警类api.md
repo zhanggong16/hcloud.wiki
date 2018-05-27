@@ -69,14 +69,14 @@ URL:/api/v1/alert_rules
       "compute_mode": ">",
       "threshold_value": 80
     },
-      "contact_groups": [
-      "group1",
-      "group2"
-    ],
-    "notify_type": [
-      0,
-      1
-    ]
+ ],
+  "contact_groups": [
+    "group1",
+    "group2"
+  ],
+  "notify_type": [
+    0,
+    1
   ]
 }
 ```
