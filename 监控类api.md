@@ -120,11 +120,13 @@ unit，单位
 ?name={name}&query={query}&start={起始时间戳}&end={结束时间戳}&interval={interval}
 
 举例：
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+查询 | url
+---|---
+cpu_used | /api/v1/monitor/detail_data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d?name=cpu_used&query=exported_instance='192.168.0.92:9100',group='gateway',exported_job='node_group',instance='114.67.76.108:9091',job='gateway'&start=1526346000&end=1526347000&interval=15
+memory_used_rate | /api/v1/monitor/detail_data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d?name=memory_used_rate&query=exported_instance='192.168.0.92:9100',group='gateway',exported_job='node_group',instance='114.67.76.108:9091',job='gateway'&start=1526346000&end=1526347000&interval=15
+network_io | /api/v1/monitor/detail_data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d?name=network_io&query=exported_instance='192.168.0.92:9100',group='gateway',exported_job='node_group',instance='114.67.76.108:9091',job='gateway',device='eth0'&start=1526346000&end=1526347000&interval=15
+disk_io | /api/v1/monitor/detail_data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d?name=disk_io&query=exported_instance='192.168.0.92:9100',group='gateway',exported_job='node_group',instance='114.67.76.108:9091',job='gateway',device='vdb'&start=1526346000&end=1526347000&interval=15
+disk_space | /api/v1/monitor/detail_data/node/847aa4a4-4632-11e8-abe3-fa163ea5419d?name=disk_space&query=exported_instance='192.168.0.92:9100',group='gateway',exported_job='node_group',fstype='xfs',instance='114.67.76.108:9091',job='gateway',mountpoint='/',device='/dev/vda1'&start=1526346000&end=1526347000&interval=15
 
 
 
