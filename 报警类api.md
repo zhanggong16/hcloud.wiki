@@ -145,7 +145,7 @@ Response：
 ```json
 {
   "service": "node",
-  "name": "temp1"
+  "name": "temp1",
   "rules": [
     {
       "monitor_items": "memory_usage",
@@ -169,9 +169,9 @@ Response：
 ```json
 {
   "services":[
-  "service": "node",	// 服务类型
-  "name": "temp1"
-  "rules": [	// 规则列表
+  "service": "node",
+  "name": "temp1",
+  "rules": [
     {
       "monitor_items": "memory_usage",
       "compute_mode": ">",
@@ -179,16 +179,15 @@ Response：
     },
     {
       "monitor_items": "memory_usage",
-      //"statistical_period": "5m",
       "compute_mode": ">",
       "threshold_value": 80
     }
   ]
 ],
 [
-  "service": "mysql",	// 服务类型
-  "name": "temp2"
-  "rules": [	// 规则列表
+  "service": "mysql",
+  "name": "temp2",
+  "rules": [
     {
       "monitor_items": "memory_usage",
       "compute_mode": ">",
