@@ -184,10 +184,8 @@ Response：
           "threshold_value": 80
         }
       ] 
-     }
-   ],
-           [
-    {
+     },
+   {
       "service": "mysql",
       "name": "temp2",
       "rules": [
