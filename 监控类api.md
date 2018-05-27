@@ -115,10 +115,16 @@ unit，单位
 
 #### 监控图表，具体数据返回，需要上面title接口的返回数据
 * Url:/api/v1/monitor/detail_data/<string:category>/<string:key>
+
 后面还有一些过滤条件，这些条件都是根据上面接口获取的，都是必填的
 ?name={name}&query={query}&start={起始时间戳}&end={结束时间戳}&interval={interval}
 
 举例：
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
 
 
 
