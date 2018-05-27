@@ -145,10 +145,7 @@ Response：
 ```json
 {
   "service": "node",
-  "names":[
-    {
-      "name": "temp1",
-      "rules": [
+  "rules": [
       {
         "monitor_items": "memory_usage",
         "compute_mode": ">",
@@ -160,23 +157,6 @@ Response：
         "threshold_value": 80
       }
     ]
-   },
-   {
-      "name": "temp2",
-      "rules": [
-      {
-        "monitor_items": "memory_usage",
-        "compute_mode": ">",
-        "threshold_value": 80
-      },
-      {
-        "monitor_items": "memory_usage",
-        "compute_mode": ">",
-        "threshold_value": 80
-      }
-    ]
-   }
-]
 }
 ```
 #### 所有服务的报警规则列表展示
