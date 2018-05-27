@@ -58,13 +58,13 @@ URL:/api/v1/alert_rules
   "name": "temp1"
   "rules": [
     {
-      "silence": 0
+      "silence": 0,
       "monitor_items": "memory_usage",
       "compute_mode": ">",
       "threshold_value": 80
     },
     {
-      "silence": 0
+      "silence": 0,
       "monitor_items": "memory_usage",
       "compute_mode": ">",
       "threshold_value": 80
