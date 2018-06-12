@@ -53,8 +53,7 @@
     "status": "success"
 }
 ```
-
-name:host自定义名称  
+* name:node自定义名称  
 description:host自定义描述  
 privateip:内网IP地址  
 os_type:操作系统类型  
