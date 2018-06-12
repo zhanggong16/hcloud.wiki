@@ -4,7 +4,9 @@
 * Url:/api/v1/node/list
 * Method:GET
 * Httpbody:NULL
-* Response:{
+* Response:
+```json
+{
     "data": [
         {
             "category": "node", 
@@ -50,6 +52,7 @@
     "message": "undefine", 
     "status": "success"
 }
+```
 
 name:host自定义名称  
 description:host自定义描述  
