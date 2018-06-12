@@ -24,7 +24,7 @@
             "privateip": "192.168.0.32", 
             "project_id": "0", 
             "remark": "", 
-            "state": "online", 
+            "alert_status": 1, 
             "update_time": "2018-05-17 20:44:07", 
             "user_id": "1"
         }, 
@@ -44,7 +44,7 @@
             "privateip": "192.168.0.92", 
             "project_id": "0", 
             "remark": "", 
-            "state": "online", 
+            "alert_status": 1, 
             "update_time": "2018-05-17 20:44:07", 
             "user_id": "1"
         }
@@ -53,19 +53,58 @@
     "status": "success"
 }
 ```
-** name:node自定义名称  
-description:host自定义描述  
-privateip:内网IP地址  
-os_type:操作系统类型  
-monitor_status:监控状态  
-cpu_physical:cpu物理核数  
-cpu_process:cpu核数  
-memory_total:内存总数  
-disk_usage:硬盘空间，多个挂载分开展示  
-state:host类型，不展示   
-project_id:所属项目id，不展示
-remark:备注，不展示  
-user_id:host所属用户id，不展示  
-host_key:host唯一键，不展示  
+>  name: node自定义名称  
+description: node自定义描述  
+privateip: 内网IP地址  
+os_type: 操作系统类型，非node资源为null  
+monitor_status: 监控状态
+cpu_physical: cpu物理核数，非node资源为null  
+cpu_process: cpu核数，非node资源为null  
+memory_total: 内存总数，非node资源为null  
+disk_usage:硬盘空间，多个挂载分开展示，非node资源为null  
+alert_status: 报警状态   
+project_id: 所属项目id，不展示
+remark: 备注，不展示  
+user_id: host所属用户id，不展示  
+host_key: host唯一键，不展示 
+category: 服务类型
 * Response http code:200
 * Validation:NULL
+#### mysql资源展示
+* Url:/api/v1/mysql/list
+* 其他同node
+* Response：
+```json
+{
+    "data": [
+        {
+            "category": "mysql", 
+            "cpu_physical": null, 
+            "cpu_process": null, 
+            "create_time": "2018-06-07 15:52:04", 
+            "description": "unlabeled", 
+            "disk_usage": null, 
+            "key": "mysql", 
+            "memory_total": null, 
+            "monitor_status": "running", 
+            "name": "mysql", 
+            "os_type": null, 
+            "port": "3306", 
+            "privateip": "192.168.0.92", 
+            "project_id": null, 
+            "remark": "", 
+            "alert_status": 1, 
+            "update_time": "2018-06-07 15:52:04", 
+            "user_id": "1"
+        }
+    ], 
+    "message": "undefine", 
+    "status": "success"
+}
+```
+#### nginx资源展示
+* Url:/api/v1/nginx/list
+* 其他同node
+#### tomcat资源展示
+* Url:/api/v1/tomcat/list
+* 其他同node
