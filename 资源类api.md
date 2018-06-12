@@ -1,10 +1,55 @@
 **测试环境http://114.67.76.75:7000**
 ### 资源管理
 #### 主机资源展示
-* Url:/api/v1/hostlist
+* Url:/api/v1/node/list
 * Method:GET
 * Httpbody:NULL
-* Response:{u'status': u'success', u'message': u'undefine', u'data': [{u'disk_usage': u'vda1:8202641408', u'host_key': u'257aa4a4-4632-11e8-abe3-fa163ea5419d', u'project_id': u'0', u'user_id': u'1', u'description': u'unlabeled', u'monitor_status': u'running', u'remark': u'', u'cpu_physical': u'1', u'memory_total': u'8202641408', u'name': u'', u'update_time': u'2018-04-22 22:00:37', u'state': u'online', u'create_time': u'2018-04-22 22:00:37', u'os_type': u'linux', u'privateip': u'192.168.0.32', u'cpu_process': u'2'}, {u'disk_usage': u'vda1:32200720384,vdb:105554829312', u'host_key': u'847aa4a4-4632-11e8-abe3-fa163ea5419d', u'project_id': u'0', u'user_id': u'1', u'description': u'unlabeled', u'monitor_status': u'running', u'remark': u'', u'cpu_physical': u'2', u'memory_total': u'16658059264', u'name': u'', u'update_time': u'2018-04-22 22:02:20', u'state': u'online', u'create_time': u'2018-04-22 22:02:20', u'os_type': u'linux', u'privateip': u'192.168.0.92', u'cpu_process': u'4'}]}
+* Response:{
+    "data": [
+        {
+            "category": "node", 
+            "cpu_physical": "1", 
+            "cpu_process": "2", 
+            "create_time": "2018-04-22 22:00:37", 
+            "description": "unlabeled", 
+            "disk_usage": "vda1:8202641408", 
+            "key": "257aa4a4-4632-11e8-abe3-fa163ea5419d", 
+            "memory_total": "8202641408", 
+            "monitor_status": "running", 
+            "name": "zhanggong", 
+            "os_type": "linux", 
+            "port": null, 
+            "privateip": "192.168.0.32", 
+            "project_id": "0", 
+            "remark": "", 
+            "state": "online", 
+            "update_time": "2018-05-17 20:44:07", 
+            "user_id": "1"
+        }, 
+        {
+            "category": "node", 
+            "cpu_physical": "2", 
+            "cpu_process": "4", 
+            "create_time": "2018-04-22 22:02:20", 
+            "description": "unlabeled", 
+            "disk_usage": "vda1:32200720384,vdb:105554829312", 
+            "key": "847aa4a4-4632-11e8-abe3-fa163ea5419d", 
+            "memory_total": "16658059264", 
+            "monitor_status": "running", 
+            "name": "zhanggong", 
+            "os_type": "linux", 
+            "port": null, 
+            "privateip": "192.168.0.92", 
+            "project_id": "0", 
+            "remark": "", 
+            "state": "online", 
+            "update_time": "2018-05-17 20:44:07", 
+            "user_id": "1"
+        }
+    ], 
+    "message": "undefine", 
+    "status": "success"
+}
 
 name:host自定义名称  
 description:host自定义描述  
