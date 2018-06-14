@@ -108,3 +108,67 @@ category: 服务类型
 #### tomcat资源展示
 * Url:/api/v1/tomcat/list
 * 其他同node
+#### 所有资源展示（用于右侧资源数量展示，以及配报警中资源展示）
+* Url:/api/v1/resources/summary
+* Method:GET
+* Httpbody:NULL
+* Response:
+```json
+{
+    "data": [
+        {
+            "category": "node", 
+            "count": "2", 
+            "data": [
+                {
+                    "name": "zhanggong", 
+                    "port": null, 
+                    "privateip": "192.168.0.32"
+                }, 
+                {
+                    "name": "zhanggong", 
+                    "port": null, 
+                    "privateip": "192.168.0.92"
+                }
+            ]
+        }, 
+        {
+            "category": "mysql", 
+            "count": "1", 
+            "data": [
+                {
+                    "name": "mysql", 
+                    "port": "3306", 
+                    "privateip": "192.168.0.92"
+                }
+            ]
+        }, 
+        {
+            "category": "tomcat", 
+            "count": "1", 
+            "data": [
+                {
+                    "name": "tomcat", 
+                    "port": "8080", 
+                    "privateip": "192.168.0.32"
+                }
+            ]
+        }, 
+        {
+            "category": "nginx", 
+            "count": "1", 
+            "data": [
+                {
+                    "name": "nginx", 
+                    "port": "80", 
+                    "privateip": "192.168.0.32"
+                }
+            ]
+        }
+    ], 
+    "message": "undefine", 
+    "status": "success"
+}
+```
+* Response http code:200
+* Validation:NULL
